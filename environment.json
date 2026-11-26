@@ -1,0 +1,7 @@
+{
+  "platform": "Windows 11",
+  "data": "week.json",
+  "commit": "29db57f0f9fdebf29c2ac82425abc7b16c6e9a79",
+  "command": "python gridshift.py",
+  "processor": "12th Gen Intel(R) Core(TM) i5-1240P"
+}

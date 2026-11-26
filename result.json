@@ -1,0 +1,61 @@
+{
+  "baseline": {
+    "starts": {
+      "batch-1": 0,
+      "batch-2": 2,
+      "batch-3": 4,
+      "batch-4": 24,
+      "batch-5": 26,
+      "batch-6": 29,
+      "batch-7": 48,
+      "batch-8": 50,
+      "batch-9": 53,
+      "batch-10": 72,
+      "batch-11": 74,
+      "batch-12": 76,
+      "batch-13": 96,
+      "batch-14": 98,
+      "batch-15": 100,
+      "batch-16": 120,
+      "batch-17": 122,
+      "batch-18": 125,
+      "batch-19": 144,
+      "batch-20": 146,
+      "batch-21": 149
+    },
+    "cost_cents": 2658,
+    "peak_kw": 7,
+    "deadline_misses": 0,
+    "seconds": 4.669999179895967e-05
+  },
+  "status": "OPTIMAL",
+  "optimized": {
+    "starts": {
+      "batch-1": 2,
+      "batch-2": 2,
+      "batch-3": 10,
+      "batch-4": 24,
+      "batch-5": 26,
+      "batch-6": 35,
+      "batch-7": 48,
+      "batch-8": 50,
+      "batch-9": 59,
+      "batch-10": 73,
+      "batch-11": 74,
+      "batch-12": 82,
+      "batch-13": 98,
+      "batch-14": 98,
+      "batch-15": 106,
+      "batch-16": 120,
+      "batch-17": 122,
+      "batch-18": 131,
+      "batch-19": 144,
+      "batch-20": 146,
+      "batch-21": 155
+    },
+    "cost_cents": 2316,
+    "peak_kw": 5,
+    "deadline_misses": 0,
+    "seconds": 0.10816080000950024
+  }
+}
